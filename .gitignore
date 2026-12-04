@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+*_profile.csv
+*_profile.md
+*_dictionary_fields_draft.csv
+*_dictionary_codes_draft.csv
+!examples/**/*.csv
+!examples/**/*.md
